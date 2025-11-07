@@ -1,5 +1,8 @@
 
+
 # Sentinel Agent
+
+[**Download latest releases here**](https://github.com/matt-15/Sentinel-Agent/releases)
 
 Desktop application for forwarding Suricata/IDS alerts to the Sentinel platform.
 
@@ -8,6 +11,7 @@ Desktop application for forwarding Suricata/IDS alerts to the Sentinel platform.
 - Real-time alert forwarding via WebSocket
 - Persistent configuration
 - Cross-platform support (Windows, Linux, macOS)
+- Sample scripts are included, please see them for acceptable JSON formats!
 
 ---
 
@@ -73,7 +77,7 @@ chmod +x dist/SentinelAgent
 3. Enter your API key
 4. Click "Start Selected" or "Start All" to begin forwarding alerts
 
-**Note:** The agent accepts files with either `.json` or `.txt` or `.log` extension, but each line must be valid JSON (Snort3/Suricata `alert_json` output format). If your file is any other file format, please select "all files" in the dropdown
+**Note:** The agent accepts files with either `.json` or `.txt` or `.log` extension, but each line must be **valid JSON** (Snort3/Suricata `alert_json` output format). If your file is any other file format, please select "all files" in the dropdown
 
 ---
 
@@ -115,5 +119,3 @@ python3 main.py  # Linux/macOS
 
 ## Support
 For issues or questions, please open an issue on GitHub or contact the project maintainer.
-
-Sample scripts for zeek and snort with a compatible json format are included!
