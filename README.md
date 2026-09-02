@@ -3,7 +3,7 @@
 # Sentinel Agent
 
 [**Download latest releases here**](https://github.com/matt-15/Sentinel-Agent/releases)
-
+[**Find the full Sentinel Project here**](https://github.com/Roh00t/CSIT321-FYP-25-S3-07-Project-Sentinel)
 Desktop application for forwarding Suricata/IDS alerts to the Sentinel platform.
 
 ## Features
